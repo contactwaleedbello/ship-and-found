@@ -2,6 +2,8 @@ import os
 import struct
 import zlib
 
+import utils.transport
+import utils.session
 # Embedded 8x8 monochrome bitmap font for ASCII 32..126
 FONT_8X8 = {
     ' ': [0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00],
